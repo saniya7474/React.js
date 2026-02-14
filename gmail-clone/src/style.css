@@ -1,0 +1,93 @@
+.gmail-container{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+}
+
+.gmail-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.gmail-header {
+  display: flex;
+  text-align: center;
+  padding: 8px 12px;
+  height: 61px;
+  background-color: #f8fafd;
+}
+
+.header-search {
+  max-width: 400px;
+  background: #e9eef6;
+  border: 0;
+  border-radius: 50px;
+}
+
+
+/*========  Side Bar*/
+
+.compose-btn{
+  background: #C2E7FF;
+  border: none !important;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: ba(60,64,67,.3), 0 1px 3px 1px rgba(60,64,67,.15);
+  color: black;
+  text-align: center;
+}
+
+
+.sidebar{
+
+padding: 9px;
+background: #f8fafd;
+}
+
+.compose-btn:hover{
+background: #C2E7FF;
+ box-shadow: 0 1px 3px 0 rgba(60,64,67,.3),0 4px 8px 3px rgba(60,64,67,.15) !important;
+}
+ul{
+  list-style: none;
+  padding: 0;
+}
+
+
+.sidebar-nav{
+  padding-left: 10px;
+}
+
+.nav-item{
+  padding: 0 24px 0 20px !important;
+  height:32px;
+  border-radius: 0 16px 16px 0 !important;
+  font-size: 14px;
+  color: #202124 !important;
+  margin: 2px 0;
+  text-decoration: none !important;
+  display: flex;
+  flex-direction: row;
+  gap: 8px ;
+}
+
+/* Main Content*/
+
+.main-content{
+display: flex;
+  flex-direction: column;
+}
+
+.email-list{
+  background: #fff;
+}
+.email-row{
+  height: 45px;
+  cursor: pointer;
+}
